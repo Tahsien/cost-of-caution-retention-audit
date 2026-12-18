@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "The Cost of Caution: code and data for auditing customer-retention policies under distribution shift"
+abstract: "Simulation code, fixed seeds, outputs and figure scripts for the synthetic benchmark in 'The Cost of Caution: Auditing Customer-Retention Policies Under Distribution Shift'. All data are synthetic."
+authors:
+  - family-names: Alrikaby
+    given-names: Zenab
+    affiliation: "Melbourne Institute of Technology"
+  - family-names: Al-Omairi
+    given-names: Lamyaa
+    affiliation: "Melbourne Institute of Technology"
+  - family-names: Hussien
+    given-names: Naseer Ali
+    affiliation: "Al-Ayen Iraqi University"
+repository-code: "https://github.com/Tahsien/cost-of-caution-retention-audit"
+keywords:
+  - customer retention
+  - uplift modelling
+  - off-policy evaluation
+  - distribution shift
+  - empirical Bernstein bounds
+version: 1.0.0
+license: MIT
+date-released: 2026-12-18

@@ -11,7 +11,7 @@ Seven retention policies share one customer pool and one 20% monthly contact bud
 ## Reproduce
 ```bash
 pip install -r requirements.txt
-./run_all.sh
+bash run_all.sh
 ```
 Python 3.13 was used. Each run's random-number generator is seeded with `1000*seed + regime_index`.
 Seeds 0-9 are used, and calibration uses seed 20261218. Outputs are deterministic for the pinned versions.

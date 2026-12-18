@@ -1,0 +1,602 @@
+{
+ "stationary|False": {
+  "none": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "harm_given_contact": NaN,
+   "contacts_per_month": 0.0
+  },
+  "static": {
+   "mean": 31.932528210442115,
+   "sd": 0.3738930614063452,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 326.025
+  },
+  "rolling": {
+   "mean": 31.206948394536397,
+   "sd": 0.7984583771948301,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 322.8833333333333
+  },
+  "margin": {
+   "mean": 31.206948394536397,
+   "sd": 0.7984583771948301,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 322.8833333333333
+  },
+  "normal": {
+   "mean": 8.211431648247183,
+   "sd": 2.1250530218105674,
+   "harm_given_contact": 0.11405323403668459,
+   "contacts_per_month": 181.275
+  },
+  "bernstein": {
+   "mean": 5.261759683642714,
+   "sd": 0.3818497665032353,
+   "harm_given_contact": 0.13723104153990817,
+   "contacts_per_month": 150.65833333333333
+  },
+  "explore": {
+   "mean": 17.772884521734568,
+   "sd": 0.7174856775861266,
+   "harm_given_contact": 0.07359178951739685,
+   "contacts_per_month": 280.94166666666666
+  },
+  "oracle": {
+   "mean": 32.55908271219459,
+   "sd": 0.06668857145153659,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 330.0
+  }
+ },
+ "covariate|False": {
+  "none": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "harm_given_contact": NaN,
+   "contacts_per_month": 0.0
+  },
+  "static": {
+   "mean": 28.760085754303542,
+   "sd": 0.7562027509952213,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 330.0
+  },
+  "rolling": {
+   "mean": 28.820514542686748,
+   "sd": 0.5758782496879866,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 321.69166666666666
+  },
+  "margin": {
+   "mean": 28.820514542686748,
+   "sd": 0.5758782496879866,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 321.69166666666666
+  },
+  "normal": {
+   "mean": 7.1277001738364145,
+   "sd": 1.4922203209526552,
+   "harm_given_contact": 0.05671359633849062,
+   "contacts_per_month": 167.50833333333333
+  },
+  "bernstein": {
+   "mean": 5.4879624153754865,
+   "sd": 0.18037586381026,
+   "harm_given_contact": 0.06398742703188146,
+   "contacts_per_month": 148.46666666666667
+  },
+  "explore": {
+   "mean": 17.84294871707176,
+   "sd": 0.4845064178563895,
+   "harm_given_contact": 0.03286060186786579,
+   "contacts_per_month": 289.1
+  },
+  "oracle": {
+   "mean": 30.129685476073757,
+   "sd": 0.0907356895874053,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 330.0
+  }
+ },
+ "gradual|False": {
+  "none": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "harm_given_contact": NaN,
+   "contacts_per_month": 0.0
+  },
+  "static": {
+   "mean": 11.933041824470616,
+   "sd": 1.194036024231251,
+   "harm_given_contact": 0.1878102095923878,
+   "contacts_per_month": 324.0416666666667
+  },
+  "rolling": {
+   "mean": 14.85056642204878,
+   "sd": 0.395934103499151,
+   "harm_given_contact": 0.02814467031266123,
+   "contacts_per_month": 323.03333333333336
+  },
+  "margin": {
+   "mean": 14.443552924858604,
+   "sd": 0.719481281053377,
+   "harm_given_contact": 0.017897921899977163,
+   "contacts_per_month": 291.93333333333334
+  },
+  "normal": {
+   "mean": -1.6462614944341436,
+   "sd": 0.6609535301347846,
+   "harm_given_contact": 0.42808128793877015,
+   "contacts_per_month": 157.875
+  },
+  "bernstein": {
+   "mean": -2.2788404838771994,
+   "sd": 0.16825704590900492,
+   "harm_given_contact": 0.45606316976875355,
+   "contacts_per_month": 147.75
+  },
+  "explore": {
+   "mean": 3.795947553949744,
+   "sd": 0.24858752440313106,
+   "harm_given_contact": 0.25477138949997025,
+   "contacts_per_month": 280.31666666666666
+  },
+  "oracle": {
+   "mean": 16.03989238401143,
+   "sd": 0.05510711695405622,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 329.68333333333334
+  }
+ },
+ "recurring|False": {
+  "none": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "harm_given_contact": NaN,
+   "contacts_per_month": 0.0
+  },
+  "static": {
+   "mean": 12.837027738167823,
+   "sd": 0.8019203864392427,
+   "harm_given_contact": 0.3790183471851968,
+   "contacts_per_month": 318.85
+  },
+  "rolling": {
+   "mean": 14.034677077968968,
+   "sd": 0.6703710103605636,
+   "harm_given_contact": 0.19219861812931835,
+   "contacts_per_month": 323.23333333333335
+  },
+  "margin": {
+   "mean": 10.00649834654424,
+   "sd": 1.6643181486364642,
+   "harm_given_contact": 0.2519506254386327,
+   "contacts_per_month": 201.85833333333332
+  },
+  "normal": {
+   "mean": -1.0843104907120165,
+   "sd": 0.8481375523132213,
+   "harm_given_contact": 0.4418307990611287,
+   "contacts_per_month": 163.31666666666666
+  },
+  "bernstein": {
+   "mean": -1.8342401318228667,
+   "sd": 0.1859042492610186,
+   "harm_given_contact": 0.4706729437828856,
+   "contacts_per_month": 150.45833333333334
+  },
+  "explore": {
+   "mean": 3.8426898466555457,
+   "sd": 0.3988237352809109,
+   "harm_given_contact": 0.34178187403993854,
+   "contacts_per_month": 282.1
+  },
+  "oracle": {
+   "mean": 18.131286431169357,
+   "sd": 0.049724440573586465,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 328.525
+  }
+ },
+ "abrupt|False": {
+  "none": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "harm_given_contact": NaN,
+   "contacts_per_month": 0.0
+  },
+  "static": {
+   "mean": -5.3491586259464246,
+   "sd": 1.9264026825329337,
+   "harm_given_contact": 0.7304124373634845,
+   "contacts_per_month": 324.2916666666667
+  },
+  "rolling": {
+   "mean": 1.7143965923106463,
+   "sd": 0.47110353207369127,
+   "harm_given_contact": 0.22371834786218348,
+   "contacts_per_month": 321.2
+  },
+  "margin": {
+   "mean": -0.07889622728956971,
+   "sd": 0.5208956543201618,
+   "harm_given_contact": 0.4035956964892412,
+   "contacts_per_month": 117.73333333333333
+  },
+  "normal": {
+   "mean": -8.663499370300444,
+   "sd": 0.13041688010193656,
+   "harm_given_contact": 0.784061135371179,
+   "contacts_per_month": 152.66666666666666
+  },
+  "bernstein": {
+   "mean": -8.660494077660752,
+   "sd": 0.1340844854283314,
+   "harm_given_contact": 0.7923591745677635,
+   "contacts_per_month": 149.41666666666666
+  },
+  "explore": {
+   "mean": -7.9878909419422515,
+   "sd": 0.2639307775976782,
+   "harm_given_contact": 0.5306592486240728,
+   "contacts_per_month": 278.6
+  },
+  "oracle": {
+   "mean": 3.639306831339623,
+   "sd": 0.059441859703323253,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 326.6333333333333
+  }
+ },
+ "cost|False": {
+  "none": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "harm_given_contact": NaN,
+   "contacts_per_month": 0.0
+  },
+  "static": {
+   "mean": 15.762237021424436,
+   "sd": 0.8016310972730992,
+   "harm_given_contact": 0.00018172377985462097,
+   "contacts_per_month": 321.0
+  },
+  "rolling": {
+   "mean": 15.93553634934872,
+   "sd": 0.3092096126326285,
+   "harm_given_contact": 0.0005923560317296796,
+   "contacts_per_month": 323.56666666666666
+  },
+  "margin": {
+   "mean": 15.026469531121489,
+   "sd": 0.7702524646192266,
+   "harm_given_contact": 0.0005245141342756184,
+   "contacts_per_month": 301.8666666666667
+  },
+  "normal": {
+   "mean": -1.6137531804173417,
+   "sd": 0.48729381463890725,
+   "harm_given_contact": 0.37572886297376096,
+   "contacts_per_month": 160.06666666666666
+  },
+  "bernstein": {
+   "mean": -2.093553665752464,
+   "sd": 0.19790992164166268,
+   "harm_given_contact": 0.40007760962359334,
+   "contacts_per_month": 150.325
+  },
+  "explore": {
+   "mean": 4.436970731977376,
+   "sd": 0.2126034746878217,
+   "harm_given_contact": 0.21184850794395263,
+   "contacts_per_month": 284.28333333333336
+  },
+  "oracle": {
+   "mean": 16.580991895982702,
+   "sd": 0.07229278302634001,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 330.0
+  }
+ },
+ "stationary|True": {
+  "none": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "harm_given_contact": NaN,
+   "contacts_per_month": 0.0
+  },
+  "static": {
+   "mean": 31.932528210442115,
+   "sd": 0.3738930614063452,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 326.025
+  },
+  "rolling": {
+   "mean": 53.207869790285294,
+   "sd": 0.8911802010330228,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 322.8833333333333
+  },
+  "margin": {
+   "mean": 53.207869790285294,
+   "sd": 0.8911802010330228,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 322.8833333333333
+  },
+  "normal": {
+   "mean": 30.212353043996075,
+   "sd": 2.2200889448975585,
+   "harm_given_contact": 0.11405323403668459,
+   "contacts_per_month": 181.275
+  },
+  "bernstein": {
+   "mean": 27.262681079391598,
+   "sd": 0.49643443501706114,
+   "harm_given_contact": 0.13723104153990817,
+   "contacts_per_month": 150.65833333333333
+  },
+  "explore": {
+   "mean": 39.77380591748345,
+   "sd": 0.8155955162171602,
+   "harm_given_contact": 0.07359178951739685,
+   "contacts_per_month": 280.94166666666666
+  },
+  "oracle": {
+   "mean": 32.55908271219459,
+   "sd": 0.06668857145153659,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 330.0
+  }
+ },
+ "covariate|True": {
+  "none": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "harm_given_contact": NaN,
+   "contacts_per_month": 0.0
+  },
+  "static": {
+   "mean": 28.760085754303542,
+   "sd": 0.7562027509952213,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 330.0
+  },
+  "rolling": {
+   "mean": 51.972365246396535,
+   "sd": 0.6140437957713859,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 321.69166666666666
+  },
+  "margin": {
+   "mean": 51.972365246396535,
+   "sd": 0.6140437957713859,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 321.69166666666666
+  },
+  "normal": {
+   "mean": 30.2795508775462,
+   "sd": 1.3892358524276098,
+   "harm_given_contact": 0.05671359633849062,
+   "contacts_per_month": 167.50833333333333
+  },
+  "bernstein": {
+   "mean": 28.63981311908527,
+   "sd": 0.2307851567626223,
+   "harm_given_contact": 0.06398742703188146,
+   "contacts_per_month": 148.46666666666667
+  },
+  "explore": {
+   "mean": 40.99479942078154,
+   "sd": 0.4935990482231772,
+   "harm_given_contact": 0.03286060186786579,
+   "contacts_per_month": 289.1
+  },
+  "oracle": {
+   "mean": 30.129685476073757,
+   "sd": 0.0907356895874053,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 330.0
+  }
+ },
+ "gradual|True": {
+  "none": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "harm_given_contact": NaN,
+   "contacts_per_month": 0.0
+  },
+  "static": {
+   "mean": 11.933041824470616,
+   "sd": 1.194036024231251,
+   "harm_given_contact": 0.1878102095923878,
+   "contacts_per_month": 324.0416666666667
+  },
+  "rolling": {
+   "mean": 12.936625685812789,
+   "sd": 0.3613273054344203,
+   "harm_given_contact": 0.02814467031266123,
+   "contacts_per_month": 323.03333333333336
+  },
+  "margin": {
+   "mean": 12.529612188622611,
+   "sd": 0.677515639831412,
+   "harm_given_contact": 0.017897921899977163,
+   "contacts_per_month": 291.93333333333334
+  },
+  "normal": {
+   "mean": -3.5602022306701384,
+   "sd": 0.6085312097903273,
+   "harm_given_contact": 0.42808128793877015,
+   "contacts_per_month": 157.875
+  },
+  "bernstein": {
+   "mean": -4.1927812201131935,
+   "sd": 0.24277920361126973,
+   "harm_given_contact": 0.45606316976875355,
+   "contacts_per_month": 147.75
+  },
+  "explore": {
+   "mean": 1.8820068177137483,
+   "sd": 0.2348095717934759,
+   "harm_given_contact": 0.25477138949997025,
+   "contacts_per_month": 280.31666666666666
+  },
+  "oracle": {
+   "mean": 16.03989238401143,
+   "sd": 0.05510711695405622,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 329.68333333333334
+  }
+ },
+ "recurring|True": {
+  "none": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "harm_given_contact": NaN,
+   "contacts_per_month": 0.0
+  },
+  "static": {
+   "mean": 12.837027738167823,
+   "sd": 0.8019203864392427,
+   "harm_given_contact": 0.3790183471851968,
+   "contacts_per_month": 318.85
+  },
+  "rolling": {
+   "mean": 13.902372601837882,
+   "sd": 0.6308203946479598,
+   "harm_given_contact": 0.19219861812931835,
+   "contacts_per_month": 323.23333333333335
+  },
+  "margin": {
+   "mean": 9.874193870413153,
+   "sd": 1.6988878088242059,
+   "harm_given_contact": 0.2519506254386327,
+   "contacts_per_month": 201.85833333333332
+  },
+  "normal": {
+   "mean": -1.2166149668431037,
+   "sd": 0.867718221581638,
+   "harm_given_contact": 0.4418307990611287,
+   "contacts_per_month": 163.31666666666666
+  },
+  "bernstein": {
+   "mean": -1.9665446079539535,
+   "sd": 0.2854240818256186,
+   "harm_given_contact": 0.4706729437828856,
+   "contacts_per_month": 150.45833333333334
+  },
+  "explore": {
+   "mean": 3.7103853705244587,
+   "sd": 0.4139510519932062,
+   "harm_given_contact": 0.34178187403993854,
+   "contacts_per_month": 282.1
+  },
+  "oracle": {
+   "mean": 18.131286431169357,
+   "sd": 0.049724440573586465,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 328.525
+  }
+ },
+ "abrupt|True": {
+  "none": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "harm_given_contact": NaN,
+   "contacts_per_month": 0.0
+  },
+  "static": {
+   "mean": -5.3491586259464246,
+   "sd": 1.9264026825329337,
+   "harm_given_contact": 0.7304124373634845,
+   "contacts_per_month": 324.2916666666667
+  },
+  "rolling": {
+   "mean": -20.201654916985103,
+   "sd": 0.700797113697804,
+   "harm_given_contact": 0.22371834786218348,
+   "contacts_per_month": 321.2
+  },
+  "margin": {
+   "mean": -21.99494773658532,
+   "sd": 0.694329338964064,
+   "harm_given_contact": 0.4035956964892412,
+   "contacts_per_month": 117.73333333333333
+  },
+  "normal": {
+   "mean": -30.579550879596194,
+   "sd": 0.32954592058208554,
+   "harm_given_contact": 0.784061135371179,
+   "contacts_per_month": 152.66666666666666
+  },
+  "bernstein": {
+   "mean": -30.576545586956502,
+   "sd": 0.3428560359639013,
+   "harm_given_contact": 0.7923591745677635,
+   "contacts_per_month": 149.41666666666666
+  },
+  "explore": {
+   "mean": -29.903942451238002,
+   "sd": 0.49408363923828613,
+   "harm_given_contact": 0.5306592486240728,
+   "contacts_per_month": 278.6
+  },
+  "oracle": {
+   "mean": 3.639306831339623,
+   "sd": 0.059441859703323253,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 326.6333333333333
+  }
+ },
+ "cost|True": {
+  "none": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "harm_given_contact": NaN,
+   "contacts_per_month": 0.0
+  },
+  "static": {
+   "mean": 15.762237021424436,
+   "sd": 0.8016310972730992,
+   "harm_given_contact": 0.00018172377985462097,
+   "contacts_per_month": 321.0
+  },
+  "rolling": {
+   "mean": 14.662588324392399,
+   "sd": 0.32318722701537134,
+   "harm_given_contact": 0.0005923560317296796,
+   "contacts_per_month": 323.56666666666666
+  },
+  "margin": {
+   "mean": 13.753521506165168,
+   "sd": 0.8249286303013904,
+   "harm_given_contact": 0.0005245141342756184,
+   "contacts_per_month": 301.8666666666667
+  },
+  "normal": {
+   "mean": -2.886701205373663,
+   "sd": 0.636739425678835,
+   "harm_given_contact": 0.37572886297376096,
+   "contacts_per_month": 160.06666666666666
+  },
+  "bernstein": {
+   "mean": -3.366501690708786,
+   "sd": 0.3140164930199666,
+   "harm_given_contact": 0.40007760962359334,
+   "contacts_per_month": 150.325
+  },
+  "explore": {
+   "mean": 3.1640227070210534,
+   "sd": 0.22835887229860385,
+   "harm_given_contact": 0.21184850794395263,
+   "contacts_per_month": 284.28333333333336
+  },
+  "oracle": {
+   "mean": 16.580991895982702,
+   "sd": 0.07229278302634001,
+   "harm_given_contact": 0.0,
+   "contacts_per_month": 330.0
+  }
+ }
+}
